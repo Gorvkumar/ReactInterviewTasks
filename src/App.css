@@ -1,0 +1,16 @@
+
+
+.textClr{
+  color: red;
+}
+
+.bgClr{
+  background-color: cornsilk;
+}
+
+.active{
+  background: green;
+  color: white;
+}
+
+
